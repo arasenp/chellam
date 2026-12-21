@@ -1,0 +1,9 @@
+.env*
+!.env.example
+node_modules/
+dist/
+preview/
+supabase/.temp/
+.DS_Store
+*.pem
+*.key
